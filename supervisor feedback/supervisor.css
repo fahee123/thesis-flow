@@ -1,0 +1,186 @@
+/* workspace-page.css – load after dashboard.css */
+
+/* ---------- PAGE BACKGROUND ---------- */
+
+.page-bg {
+  padding: 24px;
+  background: var(--panel);
+}
+
+
+/* ---------- WHITE CARDS ---------- */
+
+.page-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 1px 2px rgba(23, 19, 42, 0.03);
+}
+
+.page-card + .page-card {
+  margin-top: 16px;
+}
+
+
+/* ---------- PAGE HEADER CARD ---------- */
+
+.page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 22px;
+}
+
+.page-head small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+}
+
+.page-head h2 {
+  margin: 10px 0 8px;
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.page-head p {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+
+/* ---------- PRIMARY BUTTON ---------- */
+/* dashboard.css has no .btn, so it is defined here */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  white-space: nowrap;
+  background: var(--purple);
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px -8px rgba(124, 77, 217, 0.6);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+  background: var(--purple-dark);
+  transform: translateY(-1px);
+}
+
+.btn.lg {
+  height: 42px;
+  padding: 0 22px;
+}
+
+.create-btn span {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+
+/* ---------- ITEM LIST ---------- */
+
+.item-list {
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.item-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  transition: background 0.2s;
+}
+
+.item:hover {
+  background: #faf8fd;
+}
+
+.item-icon {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--purple-soft);
+  color: var(--purple);
+  font-size: 15px;
+  display: grid;
+  place-items: center;
+}
+
+.item-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-text strong {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.item-text small {
+  display: block;
+  margin-top: 2px;
+  color: var(--faint);
+  font-size: 12.5px;
+}
+
+.item-status {
+  color: var(--faint);
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.item-arrow {
+  width: 14px;
+  color: var(--muted);
+  font-size: 20px;
+  line-height: 1;
+  text-align: center;
+}
+
+.item:hover .item-arrow {
+  color: var(--purple);
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 600px) {
+  .page-bg {
+    padding: 16px;
+  }
+
+  .page-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .create-btn {
+    width: 100%;
+  }
+
+  .item-status {
+    display: none;
+  }
+}

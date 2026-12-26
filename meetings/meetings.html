@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meetings – THEsis Flow</title>
+  <link rel="stylesheet" href="../dashboard/dashboard.css">
+  <link rel="stylesheet" href="meetings.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <a class="logo" href="../index.html"><b>T</b> THEsis <span>Flow</span></a>
+      <button type="button" class="collapse-btn" aria-label="Collapse sidebar">›</button>
+    </div>
+    <a class="workspace-switch" href="#">
+      <span class="ws-badge">EO</span>
+      <span class="ws-text"><small>CURRENT WORKSPACE</small><strong>Emeka's project</strong></span>
+      <span class="ws-arrow" aria-hidden="true">›</span>
+    </a>
+    <p class="nav-label">YOUR WORKSPACE</p>
+    <nav class="side-nav" aria-label="Workspace">
+      <a href="../dashboard/dashboard.html"><span class="ico" aria-hidden="true">▦</span> Dashboard</a>
+      <a href="../writing workspace/workspace.html"><span class="ico" aria-hidden="true">✎</span> Writing Workspace</a>
+      <a href="../supervisor feedback/supervisor.html"><span class="ico" aria-hidden="true">▤</span> Supervisor Feedback <span class="badge">2</span></a>
+      <a href="../draft submissions/drafts.html"><span class="ico" aria-hidden="true">➤</span> Draft Submissions</a>
+      <a href="meetings.html" class="active" aria-current="page"><span class="ico" aria-hidden="true">▣</span> Meetings <span class="badge">1</span></a>
+    </nav>
+    <div class="sidebar-user">
+      <span class="avatar sm">EA<i class="online" aria-hidden="true"></i></span>
+      <span class="user-text"><strong>Emeka Adeyemi</strong><small>Student account</small></span>
+      <button type="button" class="dots" aria-label="Account menu">•••</button>
+    </div>
+  </aside>
+  <div class="content">
+    <header class="topbar">
+      <div class="topbar-title"><small>STUDENT WORKSPACE</small><h1>Meetings</h1></div>
+      <div class="topbar-actions">
+        <label class="search"><span class="sr-only">Search your workspace</span><span class="search-ico" aria-hidden="true">⌕</span><input type="search" placeholder="Search your workspace..."></label>
+        <a href="#" class="outline-btn">Supervisor view</a>
+        <button type="button" class="bell" aria-label="Notifications, 5 unread"><span aria-hidden="true">🔔</span><span class="bell-badge">5</span></button>
+        <span class="avatar">EA<i class="online" aria-hidden="true"></i></span>
+      </div>
+    </header>
+    <main class="scroll meeting-page">
+      <section class="page-card meeting-head">
+        <div><small>VIRTUAL COLLABORATION</small><h2>Meeting Centre</h2><p>Plan check-ins, discuss corrections, and keep track of action points.</p></div>
+        <a href="#upcoming" class="btn lg create-meeting"><span aria-hidden="true">+</span> Create meeting</a>
+      </section>
+
+      <section class="upcoming" id="upcoming" aria-labelledby="upcoming-title">
+        <div class="date-tile"><strong>03</strong><span>MAR</span></div>
+        <div class="meeting-info">
+          <span class="meeting-tag">UPCOMING · GOOGLE MEET</span>
+          <h2 id="upcoming-title">Weekly project check-in</h2>
+          <p>With Prof. Adaeze Okafor · Monday, 10:00–10:30 AM</p>
+          <div class="meeting-actions"><a class="btn join-btn" href="#upcoming"><span aria-hidden="true">▣</span> Join meeting</a><a class="agenda-btn" href="#calendar">View agenda</a></div>
+        </div>
+        <div class="participants" aria-label="Meeting participants"><span>AO</span><span>EA</span></div>
+      </section>
+
+      <section class="calendar-section" id="calendar" aria-label="March 2025 meetings">
+        <div class="calendar-heading"><div><h2>March 2025</h2><p>Your meetings and project deadlines</p></div><a href="#calendar">Month view</a></div>
+        <div class="week-grid">
+          <article class="day"><h3>Mon 3</h3><a class="event check-in" href="#upcoming">10:00 Supervisor check-in</a></article>
+          <article class="day"><h3>Tue 4</h3></article>
+          <article class="day"><h3>Wed 5</h3></article>
+          <article class="day"><h3>Thu 6</h3><a class="event deadline" href="#calendar">Revise Chapter 1</a></article>
+          <article class="day"><h3>Fri 7</h3></article>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+</body>
+</html>

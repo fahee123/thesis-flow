@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Draft Submissions – THEsis Flow</title>
+  <link rel="stylesheet" href="../dashboard/dashboard.css">
+  <link rel="stylesheet" href="drafts.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <a class="logo" href="../index.html"><b>T</b> THEsis <span>Flow</span></a>
+      <button type="button" class="collapse-btn" aria-label="Collapse sidebar">›</button>
+    </div>
+    <a class="workspace-switch" href="#">
+      <span class="ws-badge">EO</span>
+      <span class="ws-text"><small>CURRENT WORKSPACE</small><strong>Emeka's project</strong></span>
+      <span class="ws-arrow" aria-hidden="true">›</span>
+    </a>
+    <p class="nav-label">YOUR WORKSPACE</p>
+    <nav class="side-nav" aria-label="Workspace">
+      <a href="../dashboard/dashboard.html"><span class="ico" aria-hidden="true">▦</span> Dashboard</a>
+      <a href="../writing workspace/workspace.html"><span class="ico" aria-hidden="true">✎</span> Writing Workspace</a>
+      <a href="../supervisor feedback/supervisor.html"><span class="ico" aria-hidden="true">▤</span> Supervisor Feedback <span class="badge">2</span></a>
+      <a href="drafts.html" class="active" aria-current="page"><span class="ico" aria-hidden="true">➤</span> Draft Submissions</a>
+      <a href="../meetings/meetings.html"><span class="ico" aria-hidden="true">▭</span> Meetings <span class="badge">1</span></a>
+    </nav>
+    <div class="sidebar-user">
+      <span class="avatar sm">EA<i class="online" aria-hidden="true"></i></span>
+      <span class="user-text"><strong>Emeka Adeyemi</strong><small>Student account</small></span>
+      <button type="button" class="dots" aria-label="Account menu">•••</button>
+    </div>
+  </aside>
+  <div class="content">
+    <header class="topbar">
+      <div class="topbar-title"><small>STUDENT WORKSPACE</small><h1>Draft Submissions</h1></div>
+      <div class="topbar-actions">
+        <label class="search"><span class="sr-only">Search your workspace</span><span class="search-ico" aria-hidden="true">⌕</span><input type="search" placeholder="Search your workspace..."></label>
+        <a href="#" class="outline-btn">Supervisor view</a>
+        <button type="button" class="bell" aria-label="Notifications, 5 unread"><span aria-hidden="true">🔔</span><span class="bell-badge">5</span></button>
+        <span class="avatar">EA<i class="online" aria-hidden="true"></i></span>
+      </div>
+    </header>
+    <main class="scroll page-bg">
+      <section class="page-card page-head">
+        <div><small>PROJECT WORKSPACE</small><h2>Draft Submissions</h2><p>Everything for this part of your academic project, organised in one place.</p></div>
+        <a href="#draft-list" class="btn lg create-btn"><span aria-hidden="true">+</span> Create new</a>
+      </section>
+      <section class="page-card" id="draft-list" aria-label="Draft submissions">
+        <ul class="item-list">
+          <li><a href="#" class="item"><span class="item-icon" aria-hidden="true">▤</span><span class="item-text"><strong>Chapter One — Introduction</strong><small>Updated yesterday · 3,842 words</small></span><span class="item-status">In progress</span><span class="item-arrow" aria-hidden="true">›</span></a></li>
+          <li><a href="#" class="item"><span class="item-icon" aria-hidden="true">▤</span><span class="item-text"><strong>Chapter Two — Literature Review</strong><small>Updated 20 Feb · 2,104 words</small></span><span class="item-status">Drafting</span><span class="item-arrow" aria-hidden="true">›</span></a></li>
+          <li><a href="#" class="item"><span class="item-icon" aria-hidden="true">◷</span><span class="item-text"><strong>Project handbook.pdf</strong><small>Uploaded 12 Feb · 2.8 MB</small></span><span class="item-status">Reference</span><span class="item-arrow" aria-hidden="true">›</span></a></li>
+          <li><a href="#" class="item"><span class="item-icon" aria-hidden="true">✓</span><span class="item-text"><strong>Research proposal</strong><small>Approved 4 Feb</small></span><span class="item-status">Complete</span><span class="item-arrow" aria-hidden="true">›</span></a></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</div>
+</body>
+</html>

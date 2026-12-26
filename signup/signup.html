@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create your account – THEsis Flow</title>
+<link rel="stylesheet" href="../login/login.css">
+<link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+<div class="auth">
+
+  <!-- LEFT PANEL -->
+  <aside class="auth-side">
+    <a class="logo" href="../index.html"><b>T</b> THEsis <span>Flow</span></a>
+
+    <div class="testimonial">
+      <div class="quote-mark" aria-hidden="true">”</div>
+      <blockquote>
+        “THEsis Flow helped me stop overthinking every chapter. I always knew what to write next and my supervisor could review my work without endless email threads.”
+      </blockquote>
+      <div class="author">
+        <div class="av">CN</div>
+        <div>
+          <strong>Chinasa Nwosu</strong>
+          <small>Business Administration · University of Lagos</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="progress-card">
+      <small>PROJECT PROGRESS</small>
+      <strong>Chapter One completed</strong>
+      <div class="progress-track" role="progressbar" aria-valuenow="18" aria-valuemin="0" aria-valuemax="25">
+        <div class="progress-fill"></div>
+      </div>
+      <p><span aria-hidden="true">✓</span> 18 of 25 sections completed</p>
+    </div>
+  </aside>
+
+  <!-- RIGHT PANEL -->
+  <main class="auth-main">
+    <a class="back" href="../index.html">← Back to home</a>
+
+    <section class="auth-box">
+      <span class="kicker">Create your workspace</span>
+      <h1>Start your project journey</h1>
+      <p class="sub">Join THEsis Flow and turn your project into clear, achievable steps.</p>
+
+      <form action="../dashboard/dashboard.html" method="get">
+
+        <!-- ROLE SELECTOR -->
+        <fieldset class="role-select">
+          <legend class="sr-only">Choose your role</legend>
+
+          <label class="role">
+            <input type="radio" name="role" value="student" checked>
+            <span class="role-card">
+              <span class="role-icon" aria-hidden="true">✎</span>
+              <span class="role-text">
+                <strong>I’m a student</strong>
+                <small>Write and manage my project</small>
+              </span>
+            </span>
+          </label>
+
+          <label class="role">
+            <input type="radio" name="role" value="supervisor">
+            <span class="role-card">
+              <span class="role-icon" aria-hidden="true">☺</span>
+              <span class="role-text">
+                <strong>I’m a supervisor</strong>
+                <small>Review and guide students</small>
+              </span>
+            </span>
+          </label>
+        </fieldset>
+
+        <a class="google-btn" href="../dashboard/dashboard.html">
+          <span class="g" aria-hidden="true">G</span> Continue with Google
+        </a>
+
+        <div class="divider"><span>or continue with email</span></div>
+
+        <!-- NAME -->
+        <div class="field-row">
+          <div class="field">
+            <label for="first-name">First name</label>
+            <input type="text" id="first-name" name="first_name" placeholder="Emeka" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="last-name">Last name</label>
+            <input type="text" id="last-name" name="last_name" placeholder="Adeyemi" autocomplete="family-name" required>
+          </div>
+        </div>
+
+        <!-- EMAIL -->
+        <div class="field">
+          <label for="email">Academic email address</label>
+          <input type="email" id="email" name="email" placeholder="emeka@unilag.edu.ng" autocomplete="email" required>
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="password" placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required>
+            <button type="button" class="show-btn" aria-label="Show password">Show</button>
+          </div>
+        </div>
+
+        <!-- TERMS -->
+        <label class="terms">
+          <input type="checkbox" required>
+          <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</span>
+        </label>
+
+        <button type="submit" class="btn lg">Create student account</button>
+      </form>
+
+      <p class="switch">Already have an account? <a href="../login/login.html">Log in</a></p>
+
+      <p class="secure"><span aria-hidden="true">✓</span> Your academic work stays private and secure.</p>
+    </section>
+  </main>
+
+</div>
+
+</body>
+</html>

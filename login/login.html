@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in – THEsis Flow</title>
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="auth">
+
+  <!-- LEFT PANEL -->
+  <aside class="auth-side">
+    <a class="logo" href="../index.html"><b>T</b> THEsis <span>Flow</span></a>
+
+    <div class="testimonial">
+      <div class="quote-mark" aria-hidden="true">”</div>
+      <blockquote>
+        “THEsis Flow helped me stop overthinking every chapter. I always knew what to write next and my supervisor could review my work without endless email threads.”
+      </blockquote>
+      <div class="author">
+        <div class="av">CN</div>
+        <div>
+          <strong>Chinasa Nwosu</strong>
+          <small>Business Administration · University of Lagos</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="progress-card">
+      <small>PROJECT PROGRESS</small>
+      <strong>Chapter One completed</strong>
+      <div class="progress-track" role="progressbar" aria-valuenow="18" aria-valuemin="0" aria-valuemax="25">
+        <div class="progress-fill"></div>
+      </div>
+      <p><span aria-hidden="true">✓</span> 18 of 25 sections completed</p>
+    </div>
+  </aside>
+
+  <!-- RIGHT PANEL -->
+  <main class="auth-main">
+    <a class="back" href="../index.html">← Back to home</a>
+
+    <section class="auth-box">
+      <span class="kicker">Welcome back</span>
+      <h1>Continue your project</h1>
+      <p class="sub">Sign in to continue writing, researching, and collaborating.</p>
+
+      <a class="google-btn" href="../dashboard/dashboard.html">
+        <span class="g" aria-hidden="true">G</span> Continue with Google
+      </a>
+
+      <div class="divider"><span>or continue with email</span></div>
+
+      <form action="../dashboard/dashboard.html" method="get">
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="emeka@unilag.edu.ng" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password" required>
+            <button type="button" class="show-btn" aria-label="Show password">Show</button>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label class="remember">
+            <input type="checkbox"> Keep me signed in
+          </label>
+          <a href="#" class="forgot">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn lg">Log in to your workspace</button>
+      </form>
+
+      <p class="switch">New to THEsis Flow? <a href="../signup/signup.html">Create an account</a></p>
+
+      <p class="secure"><span aria-hidden="true">✓</span> Your academic work stays private and secure.</p>
+    </section>
+  </main>
+
+</div>
+
+</body>
+</html>
